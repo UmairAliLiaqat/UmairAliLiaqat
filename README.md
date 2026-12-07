@@ -1,3 +1,5 @@
+![Umair Ali Liaqat](banner.png)
+
 # Hi, I'm Umair Ali Liaqat 👋
 
 **Data Science M.Sc. student at Universität Koblenz** 🇩🇪 · **Kaggle Notebooks Expert** (top 5%) · open to **Werkstudent & Data Analyst** roles
