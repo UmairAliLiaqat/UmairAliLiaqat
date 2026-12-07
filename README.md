@@ -32,5 +32,3 @@
 
 <sub>Some projects are Kaggle team notebooks; each repo credits its co-authors.</sub>
 
-## 📈 GitHub stats
-![Stats](https://github-readme-stats.vercel.app/api?username=UmairAliLiaqat&show_icons=true&hide_border=true)
